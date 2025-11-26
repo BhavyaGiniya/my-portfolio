@@ -44,7 +44,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                         )
                         .toList(),
-                    const Gap(24),
+
                   ]
                 : null,
           ),
